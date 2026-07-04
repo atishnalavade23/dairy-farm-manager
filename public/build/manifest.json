@@ -1,0 +1,123 @@
+{
+  "_CustomCharts-1gZJXopV.js": {
+    "file": "assets/CustomCharts-1gZJXopV.js",
+    "name": "CustomCharts",
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "_Layout-CwrDNQYK.js": {
+    "file": "assets/Layout-CwrDNQYK.js",
+    "name": "Layout",
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-DhxOvpm9.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/Pages/Animals/Index.jsx": {
+    "file": "assets/Index-CEFh5NpO.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Animals/Index.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Layout-CwrDNQYK.js"
+    ]
+  },
+  "resources/js/Pages/Auth/Login.jsx": {
+    "file": "assets/Login-CJ_wjrzf.js",
+    "name": "Login",
+    "src": "resources/js/Pages/Auth/Login.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "resources/js/Pages/Auth/Register.jsx": {
+    "file": "assets/Register-BC_54lQm.js",
+    "name": "Register",
+    "src": "resources/js/Pages/Auth/Register.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "resources/js/Pages/Dashboard.jsx": {
+    "file": "assets/Dashboard-DsyHhzii.js",
+    "name": "Dashboard",
+    "src": "resources/js/Pages/Dashboard.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Layout-CwrDNQYK.js",
+      "_CustomCharts-1gZJXopV.js"
+    ]
+  },
+  "resources/js/Pages/Dung/Index.jsx": {
+    "file": "assets/Index-D4ZTSx-M.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Dung/Index.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Layout-CwrDNQYK.js",
+      "_CustomCharts-1gZJXopV.js"
+    ]
+  },
+  "resources/js/Pages/Expenses/Index.jsx": {
+    "file": "assets/Index-DojdB7cb.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Expenses/Index.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Layout-CwrDNQYK.js",
+      "_CustomCharts-1gZJXopV.js"
+    ]
+  },
+  "resources/js/Pages/Food/Index.jsx": {
+    "file": "assets/Index-q_-cljjY.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Food/Index.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Layout-CwrDNQYK.js",
+      "_CustomCharts-1gZJXopV.js"
+    ]
+  },
+  "resources/js/Pages/Milk/Index.jsx": {
+    "file": "assets/Index-DC5Z8Sm2.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Milk/Index.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_Layout-CwrDNQYK.js",
+      "_CustomCharts-1gZJXopV.js"
+    ]
+  },
+  "resources/js/app.jsx": {
+    "file": "assets/app-BIbAPN3H.js",
+    "name": "app",
+    "src": "resources/js/app.jsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/Pages/Animals/Index.jsx",
+      "resources/js/Pages/Auth/Login.jsx",
+      "resources/js/Pages/Auth/Register.jsx",
+      "resources/js/Pages/Dashboard.jsx",
+      "resources/js/Pages/Dung/Index.jsx",
+      "resources/js/Pages/Expenses/Index.jsx",
+      "resources/js/Pages/Food/Index.jsx",
+      "resources/js/Pages/Milk/Index.jsx"
+    ],
+    "css": [
+      "assets/app-DhxOvpm9.css"
+    ]
+  }
+}
